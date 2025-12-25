@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐍 Snakes & Ladders</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="header">
+            <h1>🐍 Snakes & Ladders</h1>
+        </header>
+
+        <main class="main-content">
+            
+            <div id="setup-panel" class="setup-panel">
+                <h2>🎮 New Game</h2>
+                <div class="setup-content">
+                    <div class="setup-form">
+                        <div class="form-group">
+                            <label>👥 Players</label>
+                            <input type="range" id="player-count" min="2" max="6" value="4">
+                            <span id="player-count-label">4</span>
+                        </div>
+                        <div class="form-group">
+                            <label>📐 Board Size</label>
+                            <input type="range" id="board-size" min="5" max="15" value="10">
+                            <span id="board-size-label">10x10</span>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="two-dice">
+                                🎲 Use Two Dice
+                            </label>
+                        </div>
+                        <button id="start-game-btn" class="btn btn-primary btn-large">
+                            ▶ Start Game
+                        </button>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>📚 How to Play</h3>
+                        <ul>
+                            <li>🏁 <strong>Goal:</strong> Be the first to reach the last square.</li>
+                            <li>🎲 <strong>Move:</strong> Roll the dice to advance your token.</li>
+                            <li>🪜 <strong>Ladders:</strong> Land on a ladder bottom to climb up!</li>
+                            <li>🐍 <strong>Snakes:</strong> Avoid landing on snake head to slide down.</li>
+                            <li>🎲 <strong>6 Bonus:</strong> Roll a 6 to get an extra turn!</li>
+                            <li>🎮 <strong>Controls:</strong> Choose <em>Roll Dice</em> for manual or <em>Auto Play</em>
+                                to
+                                sit back!</li>
+                        </ul>
+                    </div>
+                </div>
+            </div> 
+
+            
+                <div id="game-panel" class="game-panel hidden">
+                    <div class="board-container">
+                        <canvas id="game-canvas"></canvas>
+                    </div>
+                </div>
+
+                
+                <div class="side-panel">
+                    
+                    <div id="controls-panel" class="control-card hidden">
+                        <h3>🎮 Controls</h3>
+                        <button id="roll-dice-btn" class="btn btn-success btn-full" disabled>
+                            🎲 Roll Dice
+                        </button>
+                        <button id="auto-play-btn" class="btn btn-primary btn-full" disabled>
+                            ▶ Auto Play
+                        </button>
+                        <button id="new-game-btn" class="btn btn-danger btn-full">
+                            🔄 New Game
+                        </button>
+                        <div class="speed-control">
+                            <label>⚡ Speed</label>
+                            <input type="range" id="speed-slider" min="0.5" max="5" step="0.5" value="1">
+                        </div>
+                    </div>
+
+                    
+                    <div id="dice-panel" class="dice-card hidden">
+                        <h3>🎲 Dice</h3>
+                        <div class="dice-container">
+                            <div id="dice1" class="dice" data-value="6">
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                            </div>
+                            <div id="dice2" class="dice hidden" data-value="6">
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div id="status-panel" class="status-card hidden">
+                        <p id="status-text">Configure your game and press Start!</p>
+                    </div>
+
+                    
+                    <div id="leaderboard-panel" class="leaderboard-card hidden">
+                        <h3>🏆 Leaderboard</h3>
+                        <div class="leaderboard-header">
+                            <span>Name</span>
+                            <span>Turns</span>
+                            <span>Pos</span>
+                        </div>
+                        <div id="leaderboard"></div>
+                    </div>
+                </div>
+        </main>
+    </div>
+
+    <script src="/js/game.js"></script>
+</body>
+
+</html>

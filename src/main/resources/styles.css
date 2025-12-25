@@ -1,0 +1,154 @@
+ 
+.root {
+    -fx-font-family: "Segoe UI", "Roboto", "Helvetica Neue", sans-serif;
+     
+    -fx-background-color: linear-gradient(to bottom right, #0F2027, #203A43, #2C5364);
+}
+
+ 
+.top-bar {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-padding: 15 25;
+    -fx-alignment: center-left;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 15, 0, 0, 4);
+    -fx-border-color: rgba(255, 255, 255, 0.15);
+    -fx-border-width: 0 0 1 0;
+}
+
+.app-title {
+    -fx-font-size: 26px;
+    -fx-font-weight: 800;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.8), 3, 0, 0, 2);
+    -fx-letter-spacing: 0.5px;
+}
+
+ 
+.control-card {
+    -fx-background-color: rgba(255, 255, 255, 0.15);  
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-width: 1;
+    -fx-padding: 25;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 25, 0, 0, 10);
+}
+
+.card-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;  
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 2, 0, 0, 1);
+}
+
+ 
+.btn {
+    -fx-background-radius: 30;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 12 24;
+    -fx-text-fill: white;
+    -fx-transition: all 0.2s ease-in-out;
+}
+
+.btn-primary {
+    -fx-background-color: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
+    -fx-effect: dropshadow(gaussian, rgba(37, 117, 252, 0.5), 15, 0, 0, 5);
+}
+
+.btn-primary:hover {
+    -fx-background-color: linear-gradient(to right, #7b22dd 0%, #3686fd 100%);
+    -fx-effect: dropshadow(gaussian, rgba(37, 117, 252, 0.7), 20, 0, 0, 5);
+}
+
+.btn-primary:pressed {
+    -fx-translate-y: 2;
+    -fx-effect: dropshadow(gaussian, rgba(37, 117, 252, 0.3), 5, 0, 0, 2);
+}
+
+.btn-secondary {
+    -fx-background-color: linear-gradient(to right, #eb3349 0%, #f45c43 51%, #eb3349 100%);
+    -fx-background-size: 200% auto;
+    -fx-effect: dropshadow(gaussian, rgba(244, 92, 67, 0.5), 15, 0, 0, 5);
+}
+
+.btn-secondary:hover {
+    -fx-background-position: right center;
+}
+
+.btn-secondary:pressed {
+    -fx-translate-y: 2;
+}
+
+ 
+.board-grid {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.7), 40, 0, 0, 10);
+    -fx-background-radius: 12;
+    -fx-padding: 10;
+    -fx-border-color: rgba(255, 255, 255, 0.5);
+    -fx-border-width: 5;
+    -fx-border-radius: 12;
+}
+
+ 
+.board-cell {
+    -fx-background-insets: 1;
+    -fx-background-radius: 4;
+}
+
+.cell-odd {
+    -fx-background-color: #f7f7f7;  
+}
+
+.cell-even {
+    -fx-background-color: #e6e6fa;  
+}
+
+ 
+.cell-number {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: rgba(0, 0, 0, 0.4);
+    -fx-padding: 2;
+}
+
+ 
+ 
+
+ 
+.status-label {
+    -fx-padding: 15 30;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-background-color: rgba(0, 0, 0, 0.3);
+    -fx-background-radius: 30;
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-radius: 30;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 10, 0, 0, 3);
+}
+
+ 
+.player-row {
+    -fx-padding: 10;
+    -fx-background-radius: 12;
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+    -fx-border-width: 1;
+}
+
+.player-row-active {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-border-color: #ffeb3b;  
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(255, 235, 59, 0.4), 10, 0, 0, 0);
+}
+
+.player-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: 600;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.8), 2, 0, 0, 0);
+}
